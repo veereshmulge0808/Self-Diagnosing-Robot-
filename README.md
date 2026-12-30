@@ -37,8 +37,12 @@ The test also showed that knowing the damage does **not** bring the robot home m
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 cd robot
-../.venv/bin/python check.py                                                          # tests every part
-../.venv/bin/python film_mission.py "dead back left knee motor" --out my_mission.mp4  # films one mission, needs ffmpeg
+
+# test every part
+../.venv/bin/python check.py
+
+# film one mission (needs ffmpeg)
+../.venv/bin/python film_mission.py "dead back left knee motor" --out my_mission.mp4
 ```
 
 ## More
