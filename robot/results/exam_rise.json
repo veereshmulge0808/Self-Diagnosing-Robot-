@@ -1,0 +1,72 @@
+{
+ "healthy": {
+  "on its back": {
+   "stands": 1.0,
+   "seconds": 0.41000000000000003
+  },
+  "on its side": {
+   "stands": 1.0,
+   "seconds": 0.3
+  },
+  "on its belly": {
+   "stands": 1.0,
+   "seconds": 0.16999999999999998
+  }
+ },
+ "weak motor": {
+  "on its back": {
+   "stands": 0.9666666666666667,
+   "seconds": 0.44
+  },
+  "on its side": {
+   "stands": 1.0,
+   "seconds": 0.3
+  },
+  "on its belly": {
+   "stands": 0.9958333333333333,
+   "seconds": 0.22
+  }
+ },
+ "dead motor": {
+  "on its back": {
+   "stands": 0.9083333333333333,
+   "seconds": 0.5700000000000001
+  },
+  "on its side": {
+   "stands": 0.9541666666666667,
+   "seconds": 0.34
+  },
+  "on its belly": {
+   "stands": 0.9875,
+   "seconds": 0.32
+  }
+ },
+ "lower leg missing": {
+  "on its back": {
+   "stands": 0.975,
+   "seconds": 0.54
+  },
+  "on its side": {
+   "stands": 1.0,
+   "seconds": 0.32
+  },
+  "on its belly": {
+   "stands": 0.9916666666666667,
+   "seconds": 0.26
+  }
+ },
+ "ice": {
+  "on its back": {
+   "stands": 0.9875,
+   "seconds": 0.4
+  },
+  "on its side": {
+   "stands": 1.0,
+   "seconds": 0.26
+  },
+  "on its belly": {
+   "stands": 0.9958333333333333,
+   "seconds": 0.14
+  }
+ }
+}

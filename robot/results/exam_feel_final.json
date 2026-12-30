@@ -1,0 +1,313 @@
+{
+ "after 1.5 s of walking": {
+  "fair": 0.96,
+  "each": {
+   "nothing": 0.992,
+   "weak motor": 0.848,
+   "dead motor": 1.0,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.82,
+   "path blocked": 0.996,
+   "jammed joint (secret)": 0.94,
+   "cable (secret)": 0.992
+  },
+  "exact": {
+   "nothing": 0.992,
+   "weak motor": 0.82,
+   "dead motor": 0.992,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.816,
+   "path blocked": 0.984,
+   "jammed joint (secret)": 0.0,
+   "cable (secret)": 0.0
+  },
+  "fell": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.0040000000000000036,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.0,
+   "path blocked": 0.02400000000000002,
+   "jammed joint (secret)": 0.0,
+   "cable (secret)": 0.0
+  },
+  "surprise": {
+   "nothing": 0.7932784090286057,
+   "weak motor": 0.9766445596701551,
+   "dead motor": 2.1514546770965497,
+   "lower leg missing": 3.683456881273725,
+   "foot caught": 2.394837469487701,
+   "slippery floor": 0.8609546389994605,
+   "path blocked": 1.6181989866216702,
+   "jammed joint (secret)": 2.0523484415642406,
+   "cable (secret)": 1.579424160744862
+  },
+  "strange": {
+   "nothing": 0.0,
+   "weak motor": 0.02,
+   "dead motor": 0.36,
+   "lower leg missing": 0.676,
+   "foot caught": 0.136,
+   "slippery floor": 0.004,
+   "path blocked": 0.14,
+   "jammed joint (secret)": 0.04,
+   "cable (secret)": 0.016
+  },
+  "unsure": {
+   "nothing": 0.012,
+   "weak motor": 0.06,
+   "dead motor": 0.008,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.032,
+   "path blocked": 0.008,
+   "jammed joint (secret)": 0.208,
+   "cable (secret)": 0.008
+  }
+ },
+ "walked on 2.5 s": {
+  "fair": 0.979111111111111,
+  "each": {
+   "nothing": 0.984,
+   "weak motor": 0.924,
+   "dead motor": 1.0,
+   "lower leg missing": 0.996,
+   "foot caught": 1.0,
+   "slippery floor": 0.944,
+   "path blocked": 0.996,
+   "jammed joint (secret)": 0.968,
+   "cable (secret)": 0.996
+  },
+  "exact": {
+   "nothing": 0.988,
+   "weak motor": 0.912,
+   "dead motor": 0.98,
+   "lower leg missing": 0.996,
+   "foot caught": 1.0,
+   "slippery floor": 0.94,
+   "path blocked": 0.988,
+   "jammed joint (secret)": 0.0,
+   "cable (secret)": 0.0
+  },
+  "fell": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.0040000000000000036,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.0,
+   "path blocked": 0.02400000000000002,
+   "jammed joint (secret)": 0.0,
+   "cable (secret)": 0.0
+  },
+  "surprise": {
+   "nothing": 0.7768161717620313,
+   "weak motor": 0.9296696760544043,
+   "dead motor": 2.2712901620557404,
+   "lower leg missing": 3.7173844642991876,
+   "foot caught": 2.6145542066744984,
+   "slippery floor": 0.8474482557185872,
+   "path blocked": 1.6151285153201314,
+   "jammed joint (secret)": 2.1666692299524626,
+   "cable (secret)": 2.1959006335625952
+  },
+  "strange": {
+   "nothing": 0.0,
+   "weak motor": 0.012,
+   "dead motor": 0.4,
+   "lower leg missing": 0.632,
+   "foot caught": 0.256,
+   "slippery floor": 0.0,
+   "path blocked": 0.16,
+   "jammed joint (secret)": 0.08,
+   "cable (secret)": 0.104
+  },
+  "unsure": {
+   "nothing": 0.008,
+   "weak motor": 0.024,
+   "dead motor": 0.004,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.012,
+   "path blocked": 0.008,
+   "jammed joint (secret)": 0.184,
+   "cable (secret)": 0.0
+  }
+ },
+ "backed up 2.5 s": {
+  "fair": 0.9702222222222222,
+  "each": {
+   "nothing": 0.972,
+   "weak motor": 0.944,
+   "dead motor": 1.0,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.88,
+   "path blocked": 0.992,
+   "jammed joint (secret)": 0.956,
+   "cable (secret)": 0.996
+  },
+  "exact": {
+   "nothing": 0.98,
+   "weak motor": 0.928,
+   "dead motor": 0.984,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.876,
+   "path blocked": 0.988,
+   "jammed joint (secret)": 0.0,
+   "cable (secret)": 0.0
+  },
+  "fell": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.0040000000000000036,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.0,
+   "path blocked": 0.02400000000000002,
+   "jammed joint (secret)": 0.0,
+   "cable (secret)": 0.0
+  },
+  "surprise": {
+   "nothing": 0.8973259190793095,
+   "weak motor": 1.0166698059712662,
+   "dead motor": 3.0391654963805257,
+   "lower leg missing": 3.9479680033178166,
+   "foot caught": 1.1099136596998807,
+   "slippery floor": 0.9793143864701115,
+   "path blocked": 0.9395551636208127,
+   "jammed joint (secret)": 1.890858473858422,
+   "cable (secret)": 1.0494792619428002
+  },
+  "strange": {
+   "nothing": 0.0,
+   "weak motor": 0.024,
+   "dead motor": 0.512,
+   "lower leg missing": 0.732,
+   "foot caught": 0.004,
+   "slippery floor": 0.0,
+   "path blocked": 0.1,
+   "jammed joint (secret)": 0.02,
+   "cable (secret)": 0.0
+  },
+  "unsure": {
+   "nothing": 0.02,
+   "weak motor": 0.016,
+   "dead motor": 0.0,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.02,
+   "path blocked": 0.008,
+   "jammed joint (secret)": 0.3,
+   "cable (secret)": 0.008
+  }
+ },
+ "simple method": {
+  "after 1.5 s of walking": {
+   "fair": 0.7995555555555556,
+   "each": {
+    "nothing": 0.984,
+    "weak motor": 0.452,
+    "dead motor": 0.944,
+    "lower leg missing": 1.0,
+    "foot caught": 0.968,
+    "slippery floor": 0.08,
+    "path blocked": 0.8,
+    "jammed joint (secret)": 0.968,
+    "cable (secret)": 0.976
+   },
+   "exact": {
+    "nothing": 0.988,
+    "weak motor": 0.436,
+    "dead motor": 0.924,
+    "lower leg missing": 0.996,
+    "foot caught": 0.968,
+    "slippery floor": 0.064,
+    "path blocked": 0.8,
+    "jammed joint (secret)": 0.0,
+    "cable (secret)": 0.0
+   }
+  },
+  "walked on 2.5 s": {
+   "fair": 0.8106666666666666,
+   "each": {
+    "nothing": 0.996,
+    "weak motor": 0.484,
+    "dead motor": 0.94,
+    "lower leg missing": 1.0,
+    "foot caught": 0.968,
+    "slippery floor": 0.108,
+    "path blocked": 0.808,
+    "jammed joint (secret)": 0.968,
+    "cable (secret)": 0.972
+   },
+   "exact": {
+    "nothing": 1.0,
+    "weak motor": 0.468,
+    "dead motor": 0.928,
+    "lower leg missing": 1.0,
+    "foot caught": 0.964,
+    "slippery floor": 0.096,
+    "path blocked": 0.804,
+    "jammed joint (secret)": 0.0,
+    "cable (secret)": 0.0
+   }
+  },
+  "backed up 2.5 s": {
+   "fair": 0.62,
+   "each": {
+    "nothing": 0.84,
+    "weak motor": 0.464,
+    "dead motor": 0.932,
+    "lower leg missing": 0.992,
+    "foot caught": 0.228,
+    "slippery floor": 0.184,
+    "path blocked": 0.26,
+    "jammed joint (secret)": 0.864,
+    "cable (secret)": 0.032
+   },
+   "exact": {
+    "nothing": 0.924,
+    "weak motor": 0.36,
+    "dead motor": 0.9,
+    "lower leg missing": 0.984,
+    "foot caught": 0.116,
+    "slippery floor": 0.08,
+    "path blocked": 0.188,
+    "jammed joint (secret)": 0.0,
+    "cable (secret)": 0.0
+   }
+  }
+ },
+ "honest": [
+  [
+   0.43799903988838196,
+   0.48333333333333334,
+   60
+  ],
+  [
+   0.6103873252868652,
+   0.658273381294964,
+   278
+  ],
+  [
+   0.7805677056312561,
+   0.8532423208191127,
+   293
+  ],
+  [
+   0.9128394722938538,
+   0.9475524475524476,
+   572
+  ],
+  [
+   0.9885056614875793,
+   0.9975290338522362,
+   4047
+  ]
+ ]
+}

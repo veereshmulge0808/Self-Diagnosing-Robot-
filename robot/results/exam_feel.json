@@ -1,0 +1,265 @@
+{
+ "after 1.5 s of walking": {
+  "fair": 0.9613333333333335,
+  "each": {
+   "nothing": 0.98,
+   "weak motor": 0.84,
+   "dead motor": 1.0,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.876,
+   "path blocked": 0.996
+  },
+  "exact": {
+   "nothing": 0.98,
+   "weak motor": 0.824,
+   "dead motor": 0.976,
+   "lower leg missing": 0.992,
+   "foot caught": 1.0,
+   "slippery floor": 0.876,
+   "path blocked": 0.988
+  },
+  "fell": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.0,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.0,
+   "path blocked": 0.01200000000000001
+  },
+  "surprise": {
+   "nothing": 0.7903586737684467,
+   "weak motor": 0.9706505635140269,
+   "dead motor": 2.201597010517741,
+   "lower leg missing": 3.5799224762074116,
+   "foot caught": 2.315181620142843,
+   "slippery floor": 0.8595997667033417,
+   "path blocked": 1.6258318619519914
+  },
+  "strange": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.368,
+   "lower leg missing": 0.644,
+   "foot caught": 0.116,
+   "slippery floor": 0.0,
+   "path blocked": 0.196
+  },
+  "unsure": {
+   "nothing": 0.008,
+   "weak motor": 0.056,
+   "dead motor": 0.004,
+   "lower leg missing": 0.008,
+   "foot caught": 0.0,
+   "slippery floor": 0.024,
+   "path blocked": 0.0
+  }
+ },
+ "walked on 2.5 s": {
+  "fair": 0.9826666666666667,
+  "each": {
+   "nothing": 0.984,
+   "weak motor": 0.92,
+   "dead motor": 1.0,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.972,
+   "path blocked": 1.0
+  },
+  "exact": {
+   "nothing": 0.988,
+   "weak motor": 0.908,
+   "dead motor": 0.996,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.968,
+   "path blocked": 0.996
+  },
+  "fell": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.0040000000000000036,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.0,
+   "path blocked": 0.01200000000000001
+  },
+  "surprise": {
+   "nothing": 0.7639756722312179,
+   "weak motor": 0.9303140744813584,
+   "dead motor": 2.270537193352153,
+   "lower leg missing": 3.8038641618021685,
+   "foot caught": 2.492030664855487,
+   "slippery floor": 0.8545098045762916,
+   "path blocked": 1.64537069794078
+  },
+  "strange": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.38,
+   "lower leg missing": 0.652,
+   "foot caught": 0.184,
+   "slippery floor": 0.0,
+   "path blocked": 0.216
+  },
+  "unsure": {
+   "nothing": 0.016,
+   "weak motor": 0.04,
+   "dead motor": 0.0,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.012,
+   "path blocked": 0.0
+  }
+ },
+ "backed up 2.5 s": {
+  "fair": 0.9817777777777777,
+  "each": {
+   "nothing": 0.976,
+   "weak motor": 0.964,
+   "dead motor": 1.0,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.948,
+   "path blocked": 0.996
+  },
+  "exact": {
+   "nothing": 0.984,
+   "weak motor": 0.952,
+   "dead motor": 0.996,
+   "lower leg missing": 1.0,
+   "foot caught": 1.0,
+   "slippery floor": 0.94,
+   "path blocked": 0.988
+  },
+  "fell": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.008000000000000007,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.0,
+   "path blocked": 0.01200000000000001
+  },
+  "surprise": {
+   "nothing": 0.8924276008136749,
+   "weak motor": 1.0035908979989052,
+   "dead motor": 2.9698434887767844,
+   "lower leg missing": 3.880308646636637,
+   "foot caught": 1.0893187697698221,
+   "slippery floor": 0.9739977825846451,
+   "path blocked": 0.9518558435222922
+  },
+  "strange": {
+   "nothing": 0.0,
+   "weak motor": 0.0,
+   "dead motor": 0.492,
+   "lower leg missing": 0.696,
+   "foot caught": 0.004,
+   "slippery floor": 0.0,
+   "path blocked": 0.124
+  },
+  "unsure": {
+   "nothing": 0.012,
+   "weak motor": 0.036,
+   "dead motor": 0.0,
+   "lower leg missing": 0.0,
+   "foot caught": 0.0,
+   "slippery floor": 0.024,
+   "path blocked": 0.0
+  }
+ },
+ "simple method": {
+  "after 1.5 s of walking": {
+   "fair": 0.8004444444444445,
+   "each": {
+    "nothing": 0.976,
+    "weak motor": 0.452,
+    "dead motor": 0.944,
+    "lower leg missing": 0.996,
+    "foot caught": 0.976,
+    "slippery floor": 0.072,
+    "path blocked": 0.836
+   },
+   "exact": {
+    "nothing": 0.98,
+    "weak motor": 0.42,
+    "dead motor": 0.928,
+    "lower leg missing": 0.988,
+    "foot caught": 0.976,
+    "slippery floor": 0.068,
+    "path blocked": 0.836
+   }
+  },
+  "walked on 2.5 s": {
+   "fair": 0.7999999999999999,
+   "each": {
+    "nothing": 0.976,
+    "weak motor": 0.444,
+    "dead motor": 0.96,
+    "lower leg missing": 0.996,
+    "foot caught": 0.956,
+    "slippery floor": 0.096,
+    "path blocked": 0.82
+   },
+   "exact": {
+    "nothing": 0.976,
+    "weak motor": 0.428,
+    "dead motor": 0.944,
+    "lower leg missing": 0.996,
+    "foot caught": 0.948,
+    "slippery floor": 0.092,
+    "path blocked": 0.812
+   }
+  },
+  "backed up 2.5 s": {
+   "fair": 0.62,
+   "each": {
+    "nothing": 0.84,
+    "weak motor": 0.448,
+    "dead motor": 0.924,
+    "lower leg missing": 1.0,
+    "foot caught": 0.212,
+    "slippery floor": 0.176,
+    "path blocked": 0.3
+   },
+   "exact": {
+    "nothing": 0.908,
+    "weak motor": 0.348,
+    "dead motor": 0.884,
+    "lower leg missing": 0.996,
+    "foot caught": 0.108,
+    "slippery floor": 0.072,
+    "path blocked": 0.244
+   }
+  }
+ },
+ "honest": [
+  [
+   0.43644949793815613,
+   0.5254237288135594,
+   59
+  ],
+  [
+   0.6061657667160034,
+   0.6953125,
+   256
+  ],
+  [
+   0.7805674076080322,
+   0.8739837398373984,
+   246
+  ],
+  [
+   0.9149159789085388,
+   0.9688524590163935,
+   610
+  ],
+  [
+   0.9883877635002136,
+   0.9985286905345758,
+   4078
+  ]
+ ]
+}

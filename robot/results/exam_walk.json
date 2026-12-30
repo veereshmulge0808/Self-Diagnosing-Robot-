@@ -1,0 +1,596 @@
+{
+ "walk_healthy": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.930098313187612,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.664691672528657,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.6666666666666666,
+   "metres": 3.4675115299488515,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 0.7333333333333333,
+   "metres": 0.45672398703867906,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.8395165366147985,
+   "robots": 60
+  }
+ },
+ "walk_healthy_0": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.715107368882075,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 0.975,
+   "metres": 7.265669928217352,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.35833333333333334,
+   "metres": 2.1841823232963558,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 0.3,
+   "metres": 0.4320991358774312,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.631837476714139,
+   "robots": 60
+  }
+ },
+ "walk_healthy_1": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.930098313187612,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.664691672528657,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.6666666666666666,
+   "metres": 3.4675115299488515,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 0.7333333333333333,
+   "metres": 0.45672398703867906,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.8395165366147985,
+   "robots": 60
+  }
+ },
+ "walk_healthy_1_more": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.9440848442579615,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 0.9958333333333333,
+   "metres": 7.615483412991137,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.5916666666666667,
+   "metres": 3.3049400133492783,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 0.425,
+   "metres": 0.44446375398081145,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.855149701302649,
+   "robots": 60
+  }
+ },
+ "walk_healthy_2": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 8.061802897382298,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 0.9791666666666666,
+   "metres": 7.6040643342517145,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.3958333333333333,
+   "metres": 2.8668123399951666,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 0.058333333333333334,
+   "metres": 0.7093406951261116,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.898652927777799,
+   "robots": 60
+  }
+ },
+ "walk_told": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.875768429875092,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.696355008975897,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9916666666666667,
+   "metres": 7.853886670324547,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 8.09461545891135,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.755566463325466,
+   "robots": 60
+  }
+ },
+ "walk_told (not told)": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.875768429875092,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.653123987564427,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9875,
+   "metres": 7.906078717331602,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 7.787942222566363,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.755566463325466,
+   "robots": 60
+  }
+ },
+ "walk_told_0": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.75962556712036,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.422548015897125,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 1.0,
+   "metres": 6.327819117246736,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 4.698652170596641,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 8.560805058530406,
+   "robots": 60
+  }
+ },
+ "walk_told_0 (not told)": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.75962556712036,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.593906713771683,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9833333333333333,
+   "metres": 6.364994870335924,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 5.7399667670265355,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 8.560805058530406,
+   "robots": 60
+  }
+ },
+ "walk_told_1": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.6889304732912285,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.600725615041615,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9875,
+   "metres": 5.892064647128206,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 5.243075714164818,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 8.21905143951152,
+   "robots": 60
+  }
+ },
+ "walk_told_1 (not told)": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.6889304732912285,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.6225204860253655,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9625,
+   "metres": 5.592829424175828,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 4.7553453262148215,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 8.21905143951152,
+   "robots": 60
+  }
+ },
+ "walk_told_2": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.679856358829099,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.5540664226924115,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9875,
+   "metres": 7.295562017926768,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 7.508523957135841,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.917637786990921,
+   "robots": 60
+  }
+ },
+ "walk_told_2 (not told)": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.679856358829099,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.385193448374964,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9625,
+   "metres": 7.0019061139288885,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 6.346459198920441,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.917637786990921,
+   "robots": 60
+  }
+ },
+ "walk_told_2_more": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.7190958856943315,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.645132208905144,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 1.0,
+   "metres": 7.88111347978682,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 7.814711604226667,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.7009918929995695,
+   "robots": 60
+  }
+ },
+ "walk_told_2_more (not told)": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.7190958856943315,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.544648827340863,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 1.0,
+   "metres": 7.896239301247591,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 7.7166290717010915,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.7009918929995695,
+   "robots": 60
+  }
+ },
+ "walk_told_2_start": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.875768429875092,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.696355008975897,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9916666666666667,
+   "metres": 7.853886670324547,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 8.09461545891135,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.755566463325466,
+   "robots": 60
+  }
+ },
+ "walk_told_2_start (not told)": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.875768429875092,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.653123987564427,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9875,
+   "metres": 7.906078717331602,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 7.787942222566363,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.755566463325466,
+   "robots": 60
+  }
+ },
+ "walk_untold": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.85186755517044,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.65292533460007,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9916666666666667,
+   "metres": 7.936911925501876,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 7.987264226283112,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.655047782695481,
+   "robots": 60
+  }
+ },
+ "walk_untold_0": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 8.026393300548715,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.841946702694967,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9791666666666666,
+   "metres": 5.681185659761341,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 6.193487338051261,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 8.079285919659084,
+   "robots": 60
+  }
+ },
+ "walk_untold_1": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 8.291056125618574,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.969597614896845,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 1.0,
+   "metres": 6.927176985000127,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 5.975757055674814,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 8.323817141706025,
+   "robots": 60
+  }
+ },
+ "walk_untold_2": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.878969127077962,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.544366135174305,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9958333333333333,
+   "metres": 7.823909335745969,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 8.074267565990436,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.661529049610511,
+   "robots": 60
+  }
+ },
+ "walk_untold_2_more": {
+  "healthy": {
+   "stayed up": 1.0,
+   "metres": 7.85186755517044,
+   "robots": 60
+  },
+  "weak motor": {
+   "stayed up": 1.0,
+   "metres": 7.65292533460007,
+   "robots": 240
+  },
+  "dead motor": {
+   "stayed up": 0.9916666666666667,
+   "metres": 7.936911925501876,
+   "robots": 240
+  },
+  "lower leg missing": {
+   "stayed up": 1.0,
+   "metres": 7.987264226283112,
+   "robots": 240
+  },
+  "ice": {
+   "stayed up": 1.0,
+   "metres": 7.655047782695481,
+   "robots": 60
+  }
+ }
+}
